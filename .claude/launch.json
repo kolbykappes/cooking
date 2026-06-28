@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "burger-game",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--prefix", "burger-game"],
+      "port": 5173,
+      "autoPort": true
+    }
+  ]
+}
